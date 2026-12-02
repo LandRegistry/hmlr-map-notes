@@ -7,7 +7,7 @@
   "dependencies": {
     "@govuk-prototype-kit/common-templates": "3.0.0",
     "govuk-frontend": "6.0.0",
-    "govuk-prototype-kit": "13.19.0",
+    "govuk-prototype-kit": "14.0.4",
     "hmlr-map": "^0.1.2"
   }
 }
